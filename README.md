@@ -274,15 +274,35 @@ La implementación final, selección de funcionalidades y validación del códig
 
 ### Prompt 2
 
-> Genera un diagrama UML en Mermaid para un proyecto Java compuesto por las clases Main, MotorJuego, EntidadVideojuego, Jugador, Enemigo y SistemaPuntuacion, mostrando atributos, métodos y relaciones de herencia.
+> Ahora procedamos con las funcionalidades avanzadas
 
 ### Prompt 3
 
-> Ahora genera el README.md siguiendo todas las reglas del examen y en estilo Markdown
+> Genera un diagrama UML en Mermaid para un proyecto Java compuesto por las clases Main, MotorJuego, EntidadVideojuego, Jugador, Enemigo y SistemaPuntuacion, mostrando atributos, métodos y relaciones de herencia.
 
 ### Prompt 4
 
+> Ahora genera el README.md siguiendo todas las reglas del examen y en estilo Markdown
+
+### Prompt 5
+
 > Ayúdame para que el Main compile mejor el código
+
+### Prompt 6
+
+> Ahora fusiona la rama develop con main
+
+### Prompt 7
+
+> Ayúdame a salir del menú de git log
+
+### Prompt 8
+
+> Prefiero no borrar las ramas feature
+
+### Prompt 9
+
+> Ayúdame a volver a hacer actualizaciones en mi código para que se suba otra vez al Github
 
 ---
 
