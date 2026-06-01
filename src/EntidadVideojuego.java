@@ -1,4 +1,4 @@
-public class EntidadVideojuego {
+public abstract class EntidadVideojuego {
 
     private String nombre;
     private String tipo;
