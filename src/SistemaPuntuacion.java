@@ -26,6 +26,8 @@ public class SistemaPuntuacion {
             System.out.println(
                     "LOGRO DESBLOQUEADO: Explorador de Neon"
             );
+
+            sumarPuntos(100);
         }
     }
 
